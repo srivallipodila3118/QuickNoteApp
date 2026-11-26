@@ -1,0 +1,6 @@
+myenv/
+quicknote-env/
+venv/
+__pycache__/
+*.pyc
+notes.db
